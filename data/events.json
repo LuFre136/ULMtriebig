@@ -1,78 +1,7 @@
 {
- "generated": "2026-11-29T22:39:47.303Z",
- "count": 270,
+ "generated": "2026-11-30T15:22:55.745Z",
+ "count": 272,
  "events": [
-  {
-   "title": "Am Wellentresen – Neues Veranstaltungsformat des HfG-Archiv Ulm",
-   "subtitle": "",
-   "start": "2026-11-29T11:00",
-   "end": null,
-   "venue": "HfG-Archiv Ulm",
-   "street": "Am Hochsträß 8",
-   "zip": "89081",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53479/",
-   "image": "",
-   "categories": [
-    "Kultur",
-    "Ausstellungen"
-   ],
-   "lat": 48.3814,
-   "lon": 9.94848,
-   "types": [
-    "ausstellungen"
-   ],
-   "source": "ulm",
-   "id": "x5nk1j"
-  },
-  {
-   "title": "Neues Veranstaltungsformat: Am Wellentresen",
-   "subtitle": "",
-   "start": "2026-11-29T11:00",
-   "end": null,
-   "venue": "HfG-Archiv Ulm",
-   "street": "Am Hochsträß 8",
-   "zip": "89081",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53603/",
-   "image": "",
-   "categories": [
-    "Kultur",
-    "Ausstellungen"
-   ],
-   "lat": 48.3814,
-   "lon": 9.94848,
-   "types": [
-    "ausstellungen"
-   ],
-   "source": "ulm",
-   "id": "vmco2b"
-  },
-  {
-   "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
-   "subtitle": "Radio selber machen statt einfach nur hören",
-   "start": "2026-11-30T07:00",
-   "end": null,
-   "venue": "Radio freeFM",
-   "street": "Platzgasse 18",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1933648928&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40057,
-   "lon": 9.9912,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "ir7bs5"
-  },
   {
    "title": "Winterfreude pur beim Eisstockschießen",
    "subtitle": "Winterfreude pur – Eisstockschießen & Genuss in der Seeberger Genusswelt!",
@@ -145,29 +74,6 @@
    "id": "-idtvlm"
   },
   {
-   "title": "AUSGEBUCHT: Bücherbabys in der Kinderbibliothek",
-   "subtitle": "Musikalischer Krabbeltreff von 6-18 Monaten",
-   "start": "2026-11-30T10:30",
-   "end": null,
-   "venue": "Kinderbibliothek Ulm",
-   "street": "Vestgasse 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53815/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39672,
-   "lon": 9.99263,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-dkw9y8"
-  },
-  {
    "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
    "subtitle": "",
    "start": "2026-11-30T11:30",
@@ -190,29 +96,6 @@
    ],
    "source": "ulm",
    "id": "-kx482m"
-  },
-  {
-   "title": "Quartierstreff Mitte/Ost",
-   "subtitle": "Gemeinsam weniger allein",
-   "start": "2026-11-30T13:30",
-   "end": null,
-   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
-   "street": "Schaffnerstraße 17",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40354,
-   "lon": 9.99427,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-466s7f"
   },
   {
    "title": "Stadtführung mit Besichtigung des Münsters",
@@ -239,27 +122,27 @@
    "id": "-acy3mo"
   },
   {
-   "title": "Lust auf einen Spaziergang?",
-   "subtitle": "Gemeinsam unterwegs in Ulm",
-   "start": "2026-11-30T14:30",
+   "title": "AUSGEBUCHT: Bücherbabys in der Kinderbibliothek",
+   "subtitle": "Musikalischer Krabbeltreff von 6-18 Monaten",
+   "start": "2026-11-30T15:00",
    "end": null,
-   "venue": "Gegenüber Straßenbahnhaltestelle Staufenring",
-   "street": "Staufenring",
+   "venue": "Kinderbibliothek Ulm",
+   "street": "Vestgasse 1",
    "zip": "89073",
    "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48574/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=227769541&width=600&height=-1",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53815/",
+   "image": "",
    "categories": [
     "Freizeit"
    ],
-   "lat": 48.40605,
-   "lon": 10.00078,
+   "lat": 48.39672,
+   "lon": 9.99263,
    "types": [
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "-vmzozm"
+   "id": "-y0g07y"
   },
   {
    "title": "Winterliches Kinderbasteln",
@@ -521,6 +404,29 @@
    ],
    "source": "ulm",
    "id": "cul1ns"
+  },
+  {
+   "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
+   "subtitle": "Radio selber machen statt einfach nur hören",
+   "start": "2026-12-01T07:00",
+   "end": null,
+   "venue": "Radio freeFM",
+   "street": "Platzgasse 18",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1933648928&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40057,
+   "lon": 9.9912,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "m3eh6q"
   },
   {
    "title": "Winterfreude pur beim Eisstockschießen",
@@ -1172,7 +1078,7 @@
    "city": "Neu-Ulm",
    "price": "",
    "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53851/",
-   "image": "",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=443203951&width=600&height=-1",
    "categories": [
     "Freizeit",
     "Feste & Events"
@@ -1244,7 +1150,7 @@
    "city": "Ulm",
    "price": "",
    "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54078/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1924702037&width=600&height=-1",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=327217197&width=600&height=-1",
    "categories": [
     "Kultur",
     "Musik"
@@ -1848,6 +1754,29 @@
    "id": "8kzxuh"
   },
   {
+   "title": "Quartierstreff Mitte/Ost",
+   "subtitle": "Gemeinsam weniger allein",
+   "start": "2026-12-03T13:30",
+   "end": null,
+   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
+   "street": "Schaffnerstraße 17",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40354,
+   "lon": 9.99427,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "ewbxg0"
+  },
+  {
    "title": "\"Ich ruf' Dich gleich nochmal vielleicht später an\" — Zeichnungen",
    "subtitle": "26 Positionen von nationalen und internationalen Künstler:innen eingeladen von Philip Emde und Stefan Marx",
    "start": "2026-12-03T14:00",
@@ -2246,6 +2175,30 @@
    ],
    "source": "ulm",
    "id": "-7og2uj"
+  },
+  {
+   "title": "Backgammon Treff",
+   "subtitle": "",
+   "start": "2026-12-03T18:30",
+   "end": null,
+   "venue": "Zum Waschbären",
+   "street": "Zinglerstraße 42",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49375/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=857438733&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Sport"
+   ],
+   "lat": 48.39428,
+   "lon": 9.98252,
+   "types": [
+    "sport"
+   ],
+   "source": "ulm",
+   "id": "cje5jh"
   },
   {
    "title": "Bibelbagger",
@@ -5110,6 +5063,29 @@
    "id": "-1pi7sb"
   },
   {
+   "title": "Musischer Tag des Musischen Zentrums der Universität Ulm 2026",
+   "subtitle": "",
+   "start": "2026-12-10T19:00",
+   "end": null,
+   "venue": "Stadthaus Ulm",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "kostenlos · kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54197/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1150628845&width=600&height=-1",
+   "categories": [
+    "Kultur"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "7g5jl8"
+  },
+  {
    "title": "Dr. Leon Windscheid",
    "subtitle": "Alles perfekt",
    "start": "2026-12-10T20:00",
@@ -5490,6 +5466,30 @@
    ],
    "source": "ulm",
    "id": "949nln"
+  },
+  {
+   "title": "Ulm Backgammon Open",
+   "subtitle": "",
+   "start": "2026-12-12T10:00",
+   "end": null,
+   "venue": "Zum Waschbären",
+   "street": "Zinglerstraße 42",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49276/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=946674390&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Vereine"
+   ],
+   "lat": 48.39428,
+   "lon": 9.98252,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-5rkofx"
   },
   {
    "title": "Adventsmusik zum Jahresausklang des Richard-Wagner-Verbands Ulm/Neu-Ulm",
@@ -6175,7 +6175,7 @@
    "city": "Neu-Ulm",
    "price": "Normalpreis 32,90 €",
    "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52308/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-366674621&width=600&height=-1",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1375109301&width=600&height=-1",
    "categories": [
     "Kultur",
     "Bühne"
@@ -6331,6 +6331,30 @@
    "id": "1050c1"
   },
   {
+   "title": "WeROCK! Christmas Show 2026 – Nachwuchs gehört auf die Bühne",
+   "subtitle": "Am Sonntag, 13. Dezember 2026 bringt unsere Jugendband die Kirche zur Heiligen Familie in Ulm-Donaustetten zum Klingen.",
+   "start": "2026-12-13T18:00",
+   "end": null,
+   "venue": "Kath. Kirche »Zur Heiligen Familie«",
+   "street": "St. Floriansweg 8",
+   "zip": "89079",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54194/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=761275342&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.34876,
+   "lon": 9.93191,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "48nnkn"
+  },
+  {
    "title": "Märchenjurte Neu-Ulm für Erwachsene: Von Gaben und Geschenken",
    "subtitle": "Auf dem Mittelalterlicher Weihnachtsmarkt",
    "start": "2026-12-13T19:00",
@@ -6400,6 +6424,29 @@
    ],
    "source": "ulm",
    "id": "3ff7zg"
+  },
+  {
+   "title": "AUSGEBUCHT: Bücherbabys in der Kinderbibliothek",
+   "subtitle": "Musikalischer Krabbeltreff von 6-18 Monaten",
+   "start": "2026-12-14T10:30",
+   "end": null,
+   "venue": "Kinderbibliothek Ulm",
+   "street": "Vestgasse 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51421/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1849799062&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39672,
+   "lon": 9.99263,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "nh3xp7"
   }
  ]
 }
