@@ -1,675 +1,7 @@
 {
- "generated": "2026-12-04T19:01:46.312Z",
- "count": 272,
+ "generated": "2026-12-05T13:17:05.708Z",
+ "count": 260,
  "events": [
-  {
-   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-   "subtitle": "",
-   "start": "2026-12-04T09:00",
-   "end": null,
-   "venue": "Münsterplatz",
-   "street": "",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "3ctzxg"
-  },
-  {
-   "title": "Ulmer Weihnachtsmarkt vom 19.11.26 bis 22.12.26",
-   "subtitle": "Tradition und Vorfreude - Wir sehen uns auf dem Münsterplatz!",
-   "start": "2026-12-04T10:00",
-   "end": null,
-   "venue": "Münsterplatz Ulm",
-   "street": "Münsterplatz Ulm",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53157/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2146116524&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39843,
-   "lon": 9.99095,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "p45gjk"
-  },
-  {
-   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
-   "subtitle": "",
-   "start": "2026-12-04T11:30",
-   "end": null,
-   "venue": "Rathausplatz Neu-Ulm",
-   "street": "Augsburger Straße 15",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39542,
-   "lon": 10.00121,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "4o8evw"
-  },
-  {
-   "title": "Ethik in der Medizin 30 Jahre der blaue reiter – Journal für Philosophie",
-   "subtitle": "Öffentliches Kolloquium anlässlich 30 Jahre der blaue reiter – Journal für Philosophie",
-   "start": "2026-12-04T13:00",
-   "end": null,
-   "venue": "Institut für Geschichte, Theorie und Ethik der Medizin",
-   "street": "Oberberghof 7",
-   "zip": "89081",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54146/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1806306039&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Vorträge"
-   ],
-   "lat": 48.41793,
-   "lon": 9.94853,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "y4m41l"
-  },
-  {
-   "title": "Der originale Wintertreff im Löwen",
-   "subtitle": "Weihnachtsmarkt im historischen Söflinger Klosterhof",
-   "start": "2026-12-04T17:00",
-   "end": null,
-   "venue": "Klosterhof Söflingen",
-   "street": "Klosterhof",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-493812097&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39706,
-   "lon": 9.95363,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "-stpduo"
-  },
-  {
-   "title": "Preisverleihung Ulmer Unke 2026",
-   "subtitle": "",
-   "start": "2026-12-04T17:00",
-   "end": null,
-   "venue": "Stadtbibliothek Ulm",
-   "street": "Vestgasse 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54088/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2076837778&width=600&height=-1",
-   "categories": [
-    "Bildung"
-   ],
-   "lat": 48.39672,
-   "lon": 9.99263,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "-ls2hex"
-  },
-  {
-   "title": "Open 3D-Drucker Lab",
-   "subtitle": "Offenes 3D Drucken für alle",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45819/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1646701064&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "-ipiyu5"
-  },
-  {
-   "title": "Fashion Lab",
-   "subtitle": "Nähen - Upcyceln - Reparieren",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45715/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1723412921&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "-w5scqn"
-  },
-  {
-   "title": "Open Game Lab",
-   "subtitle": "Virtual Reality - Indie und Retro Gaming",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45881/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-440314007&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "cdurip"
-  },
-  {
-   "title": "Open Fab Lab",
-   "subtitle": "Repair, Lasercutten und Löten",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50385/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-2079890066&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "bam24u"
-  },
-  {
-   "title": "ARTvent - Offener Abend mit Kunst und Musik",
-   "subtitle": "Dozentin: Kamadevi M. S. Scheuffele",
-   "start": "2026-12-04T18:00",
-   "end": null,
-   "venue": "EinsteinHaus - Ulmer Volkshochschule",
-   "street": "Kornhausplatz 5",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53505/",
-   "image": "",
-   "categories": [
-    "Kultur",
-    "Musik"
-   ],
-   "lat": 48.40006,
-   "lon": 9.99453,
-   "types": [
-    "konzerte"
-   ],
-   "source": "ulm",
-   "id": "rhglqj"
-  },
-  {
-   "title": "Lange Saunaabende mit Motto",
-   "subtitle": "",
-   "start": "2026-12-04T19:00",
-   "end": null,
-   "venue": "Donaubad Neu-Ulm",
-   "street": "Wiblingerstr. 55",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/37710/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-382070367&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38585,
-   "lon": 9.98554,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "fxrk7a"
-  },
-  {
-   "title": "Kirtan und Aarti",
-   "subtitle": "",
-   "start": "2026-12-04T19:00",
-   "end": null,
-   "venue": "Sri Neem Karoli Baba Mandir",
-   "street": "Nelsonallee 22",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52313/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1303240215&width=600&height=-1",
-   "categories": [
-    "Kultur"
-   ],
-   "lat": 48.39025,
-   "lon": 10.01669,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "w61y7b"
-  },
-  {
-   "title": "Die Kraft der Heilsamen Klänge",
-   "subtitle": "",
-   "start": "2026-12-04T19:00",
-   "end": null,
-   "venue": "Naturheilverein Ulm/Neu-Ulm e.V.",
-   "street": "Söflinger Straße 210",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "Erwachsene/adult 10–15 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50947/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=613245994&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39453,
-   "lon": 9.96238,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-z5rp0g"
-  },
-  {
-   "title": "Groove on Ice",
-   "subtitle": "Die Oldies Night",
-   "start": "2026-12-04T19:00",
-   "end": null,
-   "venue": "Eissportanlage des Donaubad",
-   "street": "Wiblingerstr. 55",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "Eintritt 5–7 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53758/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-69429213&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.38585,
-   "lon": 9.98554,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "-fx82kp"
-  },
-  {
-   "title": "Stehaufmädchen",
-   "subtitle": "Von Rola El-Halabi, für die Bühne bearbeitet von WNZR:WNZR",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "venue": "Theater Ulm, PODIUM",
-   "street": "Herbert-von-Karajan-Platz 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53680/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1476478705&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.4015,
-   "lon": 9.98642,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "sxy665"
-  },
-  {
-   "title": "Abendjurte für Erwachsene",
-   "subtitle": "Geschichten für Erwachsene",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "venue": "Jurte auf dem Ulmer Weihnachtsmarkt",
-   "street": "Zwischen Stadthaus und Polizeipräsidium",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "ermäßigt 10 € · Eintrittspreis 16 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47387/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1843329860&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "ljmqm6"
-  },
-  {
-   "title": "Radio free FM präsentiert: Autorenlesung und Buchvorstellung mit Florian Schröder",
-   "subtitle": "30 unglaubliche Kurzgeschichten",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "venue": "Jugendhaus Büchsenstadel",
-   "street": "Platzgasse 18",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "alle 11 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53894/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2028162632&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Literatur"
-   ],
-   "lat": 48.40057,
-   "lon": 9.9912,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "okhs1r"
-  },
-  {
-   "title": "Winter Rock n Roll Bash",
-   "subtitle": "Liveband Abend in der Frau Berger",
-   "start": "2026-12-04T19:30",
-   "end": null,
-   "venue": "Club Frau Berger",
-   "street": "Ehinger Straße 19",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53921/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1103654331&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.39527,
-   "lon": 9.9824,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "rzzho3"
-  },
-  {
-   "title": "Schlager machen glücklich - Wirtschaftswunder | Achtung: Veranstaltung abgesagt",
-   "subtitle": "",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "venue": "Edwin-Scharff-Haus",
-   "street": "Silcherstraße 40",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52736/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=767675778&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39345,
-   "lon": 9.9911,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-8jfaaf"
-  },
-  {
-   "title": "Moving Toppings",
-   "subtitle": "Put the flag away!",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "venue": "ROXY Ulm, Studio",
-   "street": "Schillerstraße 1/12",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "VVK 14–19,50 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53246/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1803421903&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.39131,
-   "lon": 9.98535,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "-es0f8e"
-  },
-  {
-   "title": "ULMFASSBAR",
-   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "venue": "Florian Zimmer Theater",
-   "street": "Grethe-Weiser-Straße 2/1",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-   "image": "",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38393,
-   "lon": 10.00759,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "-6496ta"
-  },
-  {
-   "title": "Kipppunkte",
-   "subtitle": "Tanztheater von Annett Göhre",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "venue": "Theater Ulm, GROSSES HAUS",
-   "street": "Herbert-von-Karajan-Platz 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53687/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-359057458&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.4015,
-   "lon": 9.98642,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "k3m173"
-  },
-  {
-   "title": "Weihnachten mit Sarah Straub",
-   "subtitle": "Lamettasongs",
-   "start": "2026-12-04T20:00",
-   "end": null,
-   "venue": "ROXY Ulm, Werkhalle",
-   "street": "Schillerstraße 1/12",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "VVK 28,50 € · AK 32 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53933/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1139180854&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Musik"
-   ],
-   "lat": 48.39131,
-   "lon": 9.98535,
-   "types": [
-    "konzerte"
-   ],
-   "source": "ulm",
-   "id": "-tt6zj9"
-  },
-  {
-   "title": "Weird Crime",
-   "subtitle": "Erlebnisführung",
-   "start": "2026-12-04T20:15",
-   "end": null,
-   "venue": "Tourist-Information, Stadthaus",
-   "street": "Münsterplatz 50",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "Erwachsene 15 € · Ermäßigt 11 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48018/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=737407550&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Führungen & Exkursionen"
-   ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "fuehrungen"
-   ],
-   "source": "ulm",
-   "id": "ytyrmr"
-  },
-  {
-   "title": "2000er Smash Hits!",
-   "subtitle": "",
-   "start": "2026-12-04T21:00",
-   "end": null,
-   "venue": "Cocomo Club Ulm",
-   "street": "Hirschstraße 12",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53460/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=121117135&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.39889,
-   "lon": 9.98925,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "-fh15w7"
-  },
-  {
-   "title": "Ulmer Wochenmarkt | Münsterplatz",
-   "subtitle": "Weil frisch einfach besser ist!",
-   "start": "2026-12-05T07:00",
-   "end": null,
-   "venue": "Münsterplatz Ulm",
-   "street": "Münsterplatz 50",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1306818843&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "-sgf5uu"
-  },
-  {
-   "title": "Neu-Ulmer Wochenmarkt",
-   "subtitle": "",
-   "start": "2026-12-05T07:00",
-   "end": null,
-   "venue": "Petrusplatz",
-   "street": "Petrusplatz",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=984176655&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39401,
-   "lon": 9.99917,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "-3eg6uh"
-  },
   {
    "title": "Winterfreude pur beim Eisstockschießen",
    "subtitle": "Winterfreude pur – Eisstockschießen & Genuss in der Seeberger Genusswelt!",
@@ -694,51 +26,27 @@
    "id": "-2vck5f"
   },
   {
-   "title": "Stadtführung mit Besichtigung des Münsters",
-   "subtitle": "Klassische Führung",
-   "start": "2026-12-05T10:00",
+   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+   "subtitle": "",
+   "start": "2026-12-05T09:00",
    "end": null,
-   "venue": "Tourist-Information, Stadthaus",
-   "street": "Münsterplatz 50",
+   "venue": "Münsterplatz",
+   "street": "",
    "zip": "89073",
    "city": "Ulm",
-   "price": "Erwachsene/adults 12 € · Ermäßigt/Reduced 2025/26 8 € …",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-844211622&width=600&height=-1",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
+   "image": "",
    "categories": [
-    "Freizeit",
-    "Führungen & Exkursionen"
+    "Freizeit"
    ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "fuehrungen"
-   ],
-   "source": "ulm",
-   "id": "-9furgu"
-  },
-  {
-   "title": "Sauberes Vorfeld",
-   "subtitle": "",
-   "start": "2026-12-05T10:00",
-   "end": null,
-   "venue": "Café Vorfeld INN",
-   "street": "Steubenstraße 34",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52877/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-780377396&width=600&height=-1",
-   "categories": [
-    "Stadt"
-   ],
-   "lat": 48.39036,
-   "lon": 10.00766,
+   "lat": 48.40397,
+   "lon": 10.00001,
    "types": [
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "-ak8xog"
+   "id": "-3ekiv1"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -765,6 +73,30 @@
    "id": "-6807is"
   },
   {
+   "title": "Ulmer Weihnachtsmarkt vom 19.11.26 bis 22.12.26",
+   "subtitle": "Tradition und Vorfreude - Wir sehen uns auf dem Münsterplatz!",
+   "start": "2026-12-05T10:00",
+   "end": null,
+   "venue": "Münsterplatz Ulm",
+   "street": "Münsterplatz Ulm",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53157/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2146116524&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39843,
+   "lon": 9.99095,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "o099sv"
+  },
+  {
    "title": "Louise Stomps. Konturen des Inneren",
    "subtitle": "Sonderausstellung im Kunstmuseum",
    "start": "2026-12-05T10:00",
@@ -787,53 +119,6 @@
    ],
    "source": "ulm",
    "id": "3wvrad"
-  },
-  {
-   "title": "Advents - Frühstücks - malen",
-   "subtitle": "die beste ART, die Weihnachtszeit zu beginnen (workshop)",
-   "start": "2026-12-05T10:00",
-   "end": null,
-   "venue": "atelier creanne, Nelson-Barracks",
-   "street": "Hirthstraße 3",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49985/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1823312926&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39147,
-   "lon": 10.01412,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-ys6vxf"
-  },
-  {
-   "title": "40 Jahre Bananensprayer",
-   "subtitle": "Thomas Baumgärtel | Street Art und zeitgenössische Kunst",
-   "start": "2026-12-05T10:00",
-   "end": null,
-   "venue": "Galerie am Saumarkt, Ulm",
-   "street": "Fischergasse 34",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53776/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-916202905&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Ausstellungen"
-   ],
-   "lat": 48.39518,
-   "lon": 9.98981,
-   "types": [
-    "ausstellungen"
-   ],
-   "source": "ulm",
-   "id": "xusgni"
   },
   {
    "title": "GRÜN kann ab und zu auch sehr skurril sein",
@@ -906,29 +191,6 @@
    ],
    "source": "ulm",
    "id": "82gn07"
-  },
-  {
-   "title": "Kreatives Schreiben mit Spazieren – jeden Samstag",
-   "subtitle": "",
-   "start": "2026-12-05T11:00",
-   "end": null,
-   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
-   "street": "Vestgasse",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51932/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-249240985&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39704,
-   "lon": 9.99289,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "65psis"
   },
   {
    "title": "Neue Ausstellung „Vom Logo zur Identität: Visuelle Erscheinungsbilder der Bundesrepublik“",
@@ -1075,52 +337,28 @@
    "id": "-c751rt"
   },
   {
-   "title": "P12 im Advent",
-   "subtitle": "Wort und Musik zur Mittagszeit",
-   "start": "2026-12-05T12:00",
+   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
+   "subtitle": "",
+   "start": "2026-12-05T11:30",
    "end": null,
-   "venue": "Ulmer Münster",
-   "street": "Münsterplatz 21",
-   "zip": "89073",
-   "city": "Ulm",
+   "venue": "Rathausplatz Neu-Ulm",
+   "street": "Augsburger Straße 15",
+   "zip": "89231",
+   "city": "Neu-Ulm",
    "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1270143451&width=600&height=-1",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
    "categories": [
-    "Kultur",
-    "Musik"
+    "Freizeit",
+    "Märkte & Messen"
    ],
-   "lat": 48.39921,
-   "lon": 9.99322,
+   "lat": 48.39542,
+   "lon": 10.00121,
    "types": [
-    "konzerte"
+    "maerkte"
    ],
    "source": "ulm",
-   "id": "7b9zkz"
-  },
-  {
-   "title": "Die Jurte auf dem Weihnachtsmarkt",
-   "subtitle": "Erzähltheater",
-   "start": "2026-12-05T12:30",
-   "end": null,
-   "venue": "Jurte auf dem Ulmer Weihnachtsmarkt",
-   "street": "Zwischen Stadthaus und Polizeipräsidium",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "Eintritt 6 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47316/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=941279798&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "-4q8wzs"
+   "id": "gkiwr"
   },
   {
    "title": "Action Painting",
@@ -1240,6 +478,54 @@
    "id": "rzvxox"
   },
   {
+   "title": "Stadtführung mit Besichtigung des Münsters",
+   "subtitle": "Klassische Führung",
+   "start": "2026-12-05T14:30",
+   "end": null,
+   "venue": "Tourist-Information, Stadthaus",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Erwachsene/adults 12 € · Ermäßigt/Reduced 2025/26 8 € …",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-844211622&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Führungen & Exkursionen"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "fuehrungen"
+   ],
+   "source": "ulm",
+   "id": "-3mxwuf"
+  },
+  {
+   "title": "Die Jurte auf dem Weihnachtsmarkt",
+   "subtitle": "Erzähltheater",
+   "start": "2026-12-05T14:30",
+   "end": null,
+   "venue": "Jurte auf dem Ulmer Weihnachtsmarkt",
+   "street": "Zwischen Stadthaus und Polizeipräsidium",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Eintritt 6 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47316/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=941279798&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.40397,
+   "lon": 10.00001,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-rezia2"
+  },
+  {
    "title": "Nikolausfenster",
    "subtitle": "",
    "start": "2026-12-05T14:30",
@@ -1311,6 +597,30 @@
    "id": "-c31qf3"
   },
   {
+   "title": "ULMFASSBAR",
+   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
+   "start": "2026-12-05T15:00",
+   "end": null,
+   "venue": "Florian Zimmer Theater",
+   "street": "Grethe-Weiser-Straße 2/1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
+   "image": "",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38393,
+   "lon": 10.00759,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "6rmtdz"
+  },
+  {
    "title": "Foto Walk: spazieren und fotografieren – jeden Samstag",
    "subtitle": "peerwalk",
    "start": "2026-12-05T16:00",
@@ -1355,6 +665,30 @@
    ],
    "source": "ulm",
    "id": "dqamaf"
+  },
+  {
+   "title": "Der originale Wintertreff im Löwen",
+   "subtitle": "Weihnachtsmarkt im historischen Söflinger Klosterhof",
+   "start": "2026-12-05T17:00",
+   "end": null,
+   "venue": "Klosterhof Söflingen",
+   "street": "Klosterhof",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-493812097&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39706,
+   "lon": 9.95363,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "-x1d9tt"
   },
   {
    "title": "A Christmas Overture (Vol. 2)",
@@ -1904,6 +1238,30 @@
    ],
    "source": "ulm",
    "id": "-p4ronf"
+  },
+  {
+   "title": "P12 im Advent",
+   "subtitle": "Wort und Musik zur Mittagszeit",
+   "start": "2026-12-06T12:00",
+   "end": null,
+   "venue": "Ulmer Münster",
+   "street": "Münsterplatz 21",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53932/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1270143451&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39921,
+   "lon": 9.99322,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "at3yzo"
   },
   {
    "title": "FLO-Zirkus by Florian Zimmer",
@@ -3248,6 +2606,30 @@
    "id": "-vg0mfm"
   },
   {
+   "title": "Abendjurte für Erwachsene",
+   "subtitle": "Geschichten für Erwachsene",
+   "start": "2026-12-08T19:30",
+   "end": null,
+   "venue": "Jurte auf dem Ulmer Weihnachtsmarkt",
+   "street": "Zwischen Stadthaus und Polizeipräsidium",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "ermäßigt 10 € · Eintrittspreis 16 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47387/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1843329860&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.40397,
+   "lon": 10.00001,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-84xrjy"
+  },
+  {
    "title": "Salsa Movimientos Tanzkurs",
    "subtitle": "Free your soul: Aerobes Bewegungstraining für Körper, Seele und Geist mit dem Flair der kubanischen und brasilianischen Musik",
    "start": "2026-12-08T20:00",
@@ -3294,6 +2676,54 @@
    ],
    "source": "ulm",
    "id": "8vzwfl"
+  },
+  {
+   "title": "Ulmer Wochenmarkt | Münsterplatz",
+   "subtitle": "Weil frisch einfach besser ist!",
+   "start": "2026-12-09T07:00",
+   "end": null,
+   "venue": "Münsterplatz Ulm",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/41922/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1306818843&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "-wvzwtm"
+  },
+  {
+   "title": "Neu-Ulmer Wochenmarkt",
+   "subtitle": "",
+   "start": "2026-12-09T07:00",
+   "end": null,
+   "venue": "Petrusplatz",
+   "street": "Petrusplatz",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/1050/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=984176655&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39401,
+   "lon": 9.99917,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "brk0gr"
   },
   {
    "title": "Musikalisch durch die Jahreszeiten",
@@ -4424,6 +3854,101 @@
    "id": "t38sqq"
   },
   {
+   "title": "Open 3D-Drucker Lab",
+   "subtitle": "Offenes 3D Drucken für alle",
+   "start": "2026-12-11T18:00",
+   "end": null,
+   "venue": "Verschwörhaus",
+   "street": "Weinhof 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45819/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1646701064&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Kurse"
+   ],
+   "lat": 48.39646,
+   "lon": 9.99042,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "84oim7"
+  },
+  {
+   "title": "Fashion Lab",
+   "subtitle": "Nähen - Upcyceln - Reparieren",
+   "start": "2026-12-11T18:00",
+   "end": null,
+   "venue": "Verschwörhaus",
+   "street": "Weinhof 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45715/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1723412921&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Kurse"
+   ],
+   "lat": 48.39646,
+   "lon": 9.99042,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "-5bkvab"
+  },
+  {
+   "title": "Open Game Lab",
+   "subtitle": "Virtual Reality - Indie und Retro Gaming",
+   "start": "2026-12-11T18:00",
+   "end": null,
+   "venue": "Verschwörhaus",
+   "street": "Weinhof 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45881/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-440314007&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Kurse"
+   ],
+   "lat": 48.39646,
+   "lon": 9.99042,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "-vt1t03"
+  },
+  {
+   "title": "Open Fab Lab",
+   "subtitle": "Repair, Lasercutten und Löten",
+   "start": "2026-12-11T18:00",
+   "end": null,
+   "venue": "Verschwörhaus",
+   "street": "Weinhof 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50385/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-2079890066&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39646,
+   "lon": 9.99042,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-wwaidy"
+  },
+  {
    "title": "Bhakti Wochenende",
    "subtitle": "",
    "start": "2026-12-11T19:00",
@@ -4541,6 +4066,30 @@
    ],
    "source": "ulm",
    "id": "4wq5za"
+  },
+  {
+   "title": "Stehaufmädchen",
+   "subtitle": "Von Rola El-Halabi, für die Bühne bearbeitet von WNZR:WNZR",
+   "start": "2026-12-11T19:30",
+   "end": null,
+   "venue": "Theater Ulm, PODIUM",
+   "street": "Herbert-von-Karajan-Platz 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53680/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1476478705&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.4015,
+   "lon": 9.98642,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-mz9w6f"
   },
   {
    "title": "Ernst & Heinrich",
@@ -4663,6 +4212,30 @@
    "id": "uziujl"
   },
   {
+   "title": "Kipppunkte",
+   "subtitle": "Tanztheater von Annett Göhre",
+   "start": "2026-12-11T20:00",
+   "end": null,
+   "venue": "Theater Ulm, GROSSES HAUS",
+   "street": "Herbert-von-Karajan-Platz 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53687/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-359057458&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.4015,
+   "lon": 9.98642,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "3c93mz"
+  },
+  {
    "title": "Flashback 2010er Party",
    "subtitle": "",
    "start": "2026-12-11T21:00",
@@ -4733,6 +4306,29 @@
    ],
    "source": "ulm",
    "id": "-5rkofx"
+  },
+  {
+   "title": "Kreatives Schreiben mit Spazieren – jeden Samstag",
+   "subtitle": "",
+   "start": "2026-12-12T11:00",
+   "end": null,
+   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
+   "street": "Vestgasse",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51932/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-249240985&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39704,
+   "lon": 9.99289,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-4k8vuo"
   },
   {
    "title": "Adventsmusik zum Jahresausklang des Richard-Wagner-Verbands Ulm/Neu-Ulm",
@@ -6183,6 +5779,30 @@
    "id": "-o4hqka"
   },
   {
+   "title": "Sitzung des Ortschaftsrats Einsingen",
+   "subtitle": "",
+   "start": "2026-12-17T19:00",
+   "end": null,
+   "venue": "Rathaus Ulm",
+   "street": "Marktplatz 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54312/",
+   "image": "",
+   "categories": [
+    "Stadt",
+    "Sitzungstermine"
+   ],
+   "lat": 48.39693,
+   "lon": 9.99322,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-ndyub1"
+  },
+  {
    "title": "Django Asül – Rückspiegel 2026",
    "subtitle": "Ein satirischer Jahresrückblick",
    "start": "2026-12-17T19:30",
@@ -6229,30 +5849,6 @@
    ],
    "source": "ulm",
    "id": "-j2sink"
-  },
-  {
-   "title": "Sitzung des Ortschaftsrats Lehr",
-   "subtitle": "",
-   "start": "2026-12-17T19:30",
-   "end": null,
-   "venue": "Rathaus Ulm",
-   "street": "Marktplatz 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54288/",
-   "image": "",
-   "categories": [
-    "Stadt",
-    "Sitzungstermine"
-   ],
-   "lat": 48.39693,
-   "lon": 9.99322,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "8x5qs3"
   },
   {
    "title": "The Music of Disney Live in Concert",
@@ -6443,6 +6039,127 @@
    ],
    "source": "ulm",
    "id": "-f1pxp8"
+  },
+  {
+   "title": "Christine Schütze: In Dubio Jubilo – im Zweifel bin ich froh!",
+   "subtitle": "Klavierkabarett",
+   "start": "2026-12-18T20:00",
+   "end": null,
+   "venue": "Zehntstadel Leipheim",
+   "street": "Schlosshof 2",
+   "zip": "89340",
+   "city": "Leipheim",
+   "price": "VK/AK 25–27 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52810/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=76799791&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.45026,
+   "lon": 10.21928,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "qnoqzz"
+  },
+  {
+   "title": "Fliegende Haie + Lisae im Club Schilli, Ulm",
+   "subtitle": "",
+   "start": "2026-12-18T20:00",
+   "end": null,
+   "venue": "Club Schilli",
+   "street": "Schillerstraße 1/9",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53730/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-517342831&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39121,
+   "lon": 9.98487,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "-7a3xk2"
+  },
+  {
+   "title": "Neon & Paint",
+   "subtitle": "",
+   "start": "2026-12-18T20:00",
+   "end": null,
+   "venue": "KreativEvents Studio.",
+   "street": "Fischergasse 38",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54115/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1620204194&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.39516,
+   "lon": 9.99048,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "-oggcfc"
+  },
+  {
+   "title": "Mallorca Party",
+   "subtitle": "",
+   "start": "2026-12-18T21:00",
+   "end": null,
+   "venue": "Cocomo Club Ulm",
+   "street": "Hirschstraße 12",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53467/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1024754790&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Party",
+    "Club & Disco"
+   ],
+   "lat": 48.39889,
+   "lon": 9.98925,
+   "types": [
+    "partys"
+   ],
+   "source": "ulm",
+   "id": "-5k964n"
+  },
+  {
+   "title": "WAREHOUSE RAVE",
+   "subtitle": "w/ POLTERGST | AVE | NIIKITA & more",
+   "start": "2026-12-18T21:00",
+   "end": null,
+   "venue": "ROXY Ulm, Werkhalle",
+   "street": "Schillerstraße 1/12",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "VVK 26 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53935/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-881053816&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39131,
+   "lon": 9.98535,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "jxyj50"
   }
  ]
 }
