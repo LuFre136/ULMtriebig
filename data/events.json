@@ -1,54 +1,7 @@
 {
- "generated": "2026-12-06T22:46:30.697Z",
- "count": 241,
+ "generated": "2026-12-07T15:13:34.036Z",
+ "count": 239,
  "events": [
-  {
-   "title": "\"Messa di Gloria\", G. Puccini & \"Magnificat\", J. Rutter",
-   "subtitle": "",
-   "start": "2026-12-06T18:00",
-   "end": null,
-   "venue": "Pauluskirche Ulm",
-   "street": "Frauenstr. 110",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51383/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1448513969&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Musik"
-   ],
-   "lat": 48.40527,
-   "lon": 9.99501,
-   "types": [
-    "konzerte"
-   ],
-   "source": "ulm",
-   "id": "ya5ahe"
-  },
-  {
-   "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
-   "subtitle": "Radio selber machen statt einfach nur hören",
-   "start": "2026-12-07T07:00",
-   "end": null,
-   "venue": "Radio freeFM",
-   "street": "Platzgasse 18",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1933648928&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40057,
-   "lon": 9.9912,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-ih0nk4"
-  },
   {
    "title": "Winterfreude pur beim Eisstockschießen",
    "subtitle": "Winterfreude pur – Eisstockschießen & Genuss in der Seeberger Genusswelt!",
@@ -144,29 +97,6 @@
    "id": "lsgwbh"
   },
   {
-   "title": "Kleine Buchentdecker*innen in der Stadtteilbibliothek Weststadt",
-   "subtitle": "",
-   "start": "2026-12-07T10:00",
-   "end": null,
-   "venue": "Stadtteilbibliothek Weststadt",
-   "street": "Moltkestraße 10",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53507/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39332,
-   "lon": 9.96611,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "tsjklv"
-  },
-  {
    "title": "Santa Claus is taking a nap",
    "subtitle": "Fotos von Nadja Wollinsky",
    "start": "2026-12-07T10:00",
@@ -213,52 +143,6 @@
    ],
    "source": "ulm",
    "id": "-7yr91j"
-  },
-  {
-   "title": "Lust auf einen Spaziergang?",
-   "subtitle": "Gemeinsam unterwegs in Ulm",
-   "start": "2026-12-07T13:30",
-   "end": null,
-   "venue": "Bürgerhaus Mitte",
-   "street": "Schaffnerstraße 17",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/46646/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1879522273&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40354,
-   "lon": 9.99427,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "rq7gmb"
-  },
-  {
-   "title": "Quartierstreff Mitte/Ost",
-   "subtitle": "Gemeinsam weniger allein",
-   "start": "2026-12-07T13:30",
-   "end": null,
-   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
-   "street": "Schaffnerstraße 17",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40354,
-   "lon": 9.99427,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-uh594k"
   },
   {
    "title": "Stadtführung mit Besichtigung des Münsters",
@@ -544,6 +428,29 @@
    ],
    "source": "ulm",
    "id": "-z2tqrl"
+  },
+  {
+   "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
+   "subtitle": "Radio selber machen statt einfach nur hören",
+   "start": "2026-12-08T07:00",
+   "end": null,
+   "venue": "Radio freeFM",
+   "street": "Platzgasse 18",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53213/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1933648928&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40057,
+   "lon": 9.9912,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-p8f6cl"
   },
   {
    "title": "Das Grüffelokind",
@@ -1938,6 +1845,29 @@
    ],
    "source": "ulm",
    "id": "gqwxth"
+  },
+  {
+   "title": "Quartierstreff Mitte/Ost",
+   "subtitle": "Gemeinsam weniger allein",
+   "start": "2026-12-10T13:30",
+   "end": null,
+   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
+   "street": "Schaffnerstraße 17",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40354,
+   "lon": 9.99427,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-ilk4ng"
   },
   {
    "title": "Hausaufgabenhilfe für Grundschulkinder in der Friedenskirche Neu-Ulm",
@@ -4640,6 +4570,30 @@
    ],
    "source": "ulm",
    "id": "ipdleu"
+  },
+  {
+   "title": "In dulci jubilo",
+   "subtitle": "Weihnachtssingen in der Musikschule",
+   "start": "2026-12-15T19:00",
+   "end": null,
+   "venue": "Musikschule der Stadt Ulm, Konzertsaal",
+   "street": "Marktplatz 19",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54320/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1287656203&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39625,
+   "lon": 9.99358,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "-bjb14v"
   },
   {
    "title": "Sondaschule",
