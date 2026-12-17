@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:02:02.644Z",
+ "generated": "2026-12-17T10:56:38.979Z",
  "count": 174,
  "events": [
   {
@@ -70,53 +70,6 @@
    ],
    "source": "ulm",
    "id": "-dfjl1a"
-  },
-  {
-   "title": "Winterspielplatz in der Friedenskirche Neu-Ulm",
-   "subtitle": "donnerstags",
-   "start": "2026-12-17T09:30",
-   "end": null,
-   "venue": "Friedenskirche Neu-Ulm",
-   "street": "John-F.-Kennedy-Str. 6",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/15184/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-574062552&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.37963,
-   "lon": 10.00735,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-fkbwa3"
-  },
-  {
-   "title": "Yoga Mobility Präventionskurs (10er Kurs)",
-   "subtitle": "Die Kosten werden von den Krankenkassen zu 80-100% erstattet",
-   "start": "2026-12-17T09:30",
-   "end": null,
-   "venue": "Stuntwerk",
-   "street": "Berliner Straße 25",
-   "zip": "89250",
-   "city": "Senden",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47123/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-198899068&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Sport"
-   ],
-   "lat": 48.33371,
-   "lon": 10.03701,
-   "types": [
-    "sport"
-   ],
-   "source": "ulm",
-   "id": "1jgic5"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -4122,6 +4075,53 @@
    ],
    "source": "ulm",
    "id": "r8vzed"
+  },
+  {
+   "title": "Silvesterfrühstück",
+   "subtitle": "",
+   "start": "2026-12-31T09:00",
+   "end": null,
+   "venue": "Spielburg Cafe",
+   "street": "Hummelstraße 9",
+   "zip": "89134",
+   "city": "Blaustein",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53207/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1852722702&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.41444,
+   "lon": 9.92092,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "w5t9t7"
+  },
+  {
+   "title": "Die Einsteins - Museum einer Ulmer Familie",
+   "subtitle": "",
+   "start": "2026-12-31T11:00",
+   "end": null,
+   "venue": "Museum „Die Einsteins“",
+   "street": "Weinhof 19",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53881/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1934323882&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.39598,
+   "lon": 9.99137,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "-yvaxqc"
   }
  ]
 }
