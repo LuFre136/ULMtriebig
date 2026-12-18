@@ -1,173 +1,7 @@
 {
- "generated": "2026-12-17T20:33:07.885Z",
- "count": 166,
+ "generated": "2026-12-18T10:30:41.336Z",
+ "count": 164,
  "events": [
-  {
-   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-   "subtitle": "",
-   "start": "2026-12-17T09:00",
-   "end": null,
-   "venue": "Münsterplatz",
-   "street": "",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-dfjl1a"
-  },
-  {
-   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
-   "subtitle": "",
-   "start": "2026-12-17T11:30",
-   "end": null,
-   "venue": "Rathausplatz Neu-Ulm",
-   "street": "Augsburger Straße 15",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39542,
-   "lon": 10.00121,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "3hwbne"
-  },
-  {
-   "title": "Der originale Wintertreff im Löwen",
-   "subtitle": "Weihnachtsmarkt im historischen Söflinger Klosterhof",
-   "start": "2026-12-17T17:00",
-   "end": null,
-   "venue": "Klosterhof Söflingen",
-   "street": "Klosterhof",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-493812097&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39706,
-   "lon": 9.95363,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "-u01h36"
-  },
-  {
-   "title": "Nature Journal Club",
-   "subtitle": "",
-   "start": "2026-12-17T19:00",
-   "end": null,
-   "venue": "Naturmuseum Ulm",
-   "street": "Kornhausgasse 3",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52352/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1686748300&width=600&height=-1",
-   "categories": [
-    "Kultur"
-   ],
-   "lat": 48.3998,
-   "lon": 9.99573,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "ir1kg0"
-  },
-  {
-   "title": "The Music of Disney Live in Concert",
-   "subtitle": "Tribute by String Quartet im Kerzenschein",
-   "start": "2026-12-17T20:00",
-   "end": null,
-   "venue": "Edwin-Scharff-Haus",
-   "street": "Silcherstraße 40",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53670/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1183075444&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39345,
-   "lon": 9.9911,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "hh238h"
-  },
-  {
-   "title": "Weihnachtskonzert \"Sind die Lichter angezündet\"",
-   "subtitle": "Konzert zugunsten der Aktion 100 000",
-   "start": "2026-12-17T20:00",
-   "end": null,
-   "venue": "Stadthaus Ulm",
-   "street": "Münsterplatz 50",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53871/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-2067510485&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Musik"
-   ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "konzerte"
-   ],
-   "source": "ulm",
-   "id": "-h9ckgn"
-  },
-  {
-   "title": "STUDY FEVER: Spätvorlesung",
-   "subtitle": "Deine Studentenparty am Donnerstag",
-   "start": "2026-12-17T21:00",
-   "end": null,
-   "venue": "Hinteres Kreuz",
-   "street": "Schelergasse 2",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50411/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1048223222&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.3967,
-   "lon": 9.99471,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "q47b4h"
-  },
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
    "subtitle": "Radio selber machen statt einfach nur hören",
@@ -236,6 +70,29 @@
    ],
    "source": "ulm",
    "id": "-a6b6ud"
+  },
+  {
+   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+   "subtitle": "",
+   "start": "2026-12-18T09:00",
+   "end": null,
+   "venue": "Münsterplatz",
+   "street": "",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
+   "image": "",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40397,
+   "lon": 10.00001,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-k6y3tr"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -428,6 +285,30 @@
    ],
    "source": "ulm",
    "id": "-5e3o63"
+  },
+  {
+   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
+   "subtitle": "",
+   "start": "2026-12-18T11:30",
+   "end": null,
+   "venue": "Rathausplatz Neu-Ulm",
+   "street": "Augsburger Straße 15",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39542,
+   "lon": 10.00121,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "-prkbr"
   },
   {
    "title": "P12 im Advent",
@@ -807,6 +688,30 @@
    ],
    "source": "ulm",
    "id": "o2tyv4"
+  },
+  {
+   "title": "Der originale Wintertreff im Löwen",
+   "subtitle": "Weihnachtsmarkt im historischen Söflinger Klosterhof",
+   "start": "2026-12-18T17:00",
+   "end": null,
+   "venue": "Klosterhof Söflingen",
+   "street": "Klosterhof",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53938/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-493812097&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39706,
+   "lon": 9.95363,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "-y7pd2b"
   },
   {
    "title": "Teatro Offener Treff",
@@ -3177,6 +3082,31 @@
    "id": "4iktlq"
   },
   {
+   "title": "STUDY FEVER: Spätvorlesung",
+   "subtitle": "Deine Studentenparty am Donnerstag",
+   "start": "2026-12-24T21:00",
+   "end": null,
+   "venue": "Hinteres Kreuz",
+   "street": "Schelergasse 2",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50411/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1048223222&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Party",
+    "Club & Disco"
+   ],
+   "lat": 48.3967,
+   "lon": 9.99471,
+   "types": [
+    "partys"
+   ],
+   "source": "ulm",
+   "id": "5raohh"
+  },
+  {
    "title": "Das Ukulele-Mitspiel-Konzert für einen guten Zweck",
    "subtitle": "Vier Akkorde für ein Halleluja",
    "start": "2026-12-25T20:00",
@@ -3936,6 +3866,31 @@
    ],
    "source": "ulm",
    "id": "-po3h8z"
+  },
+  {
+   "title": "NEW YEARS EVE – Silvesterparty Cocomo Ulm",
+   "subtitle": "",
+   "start": "2026-12-31T21:00",
+   "end": null,
+   "venue": "Cocomo Club Ulm",
+   "street": "Hirschstraße 12",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53468/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-392033615&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Party",
+    "Club & Disco"
+   ],
+   "lat": 48.39889,
+   "lon": 9.98925,
+   "types": [
+    "partys"
+   ],
+   "source": "ulm",
+   "id": "-81hmmt"
   }
  ]
 }
