@@ -1,196 +1,7 @@
 {
- "generated": "2026-12-18T20:30:19.224Z",
- "count": 148,
+ "generated": "2026-12-19T10:00:02.067Z",
+ "count": 143,
  "events": [
-  {
-   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-   "subtitle": "",
-   "start": "2026-12-18T09:00",
-   "end": null,
-   "venue": "Münsterplatz",
-   "street": "",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-k6y3tr"
-  },
-  {
-   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
-   "subtitle": "",
-   "start": "2026-12-18T11:30",
-   "end": null,
-   "venue": "Rathausplatz Neu-Ulm",
-   "street": "Augsburger Straße 15",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Märkte & Messen"
-   ],
-   "lat": 48.39542,
-   "lon": 10.00121,
-   "types": [
-    "maerkte"
-   ],
-   "source": "ulm",
-   "id": "-prkbr"
-  },
-  {
-   "title": "Ulmer Weihnachtscircus",
-   "subtitle": "Vorpremiere zugunsten der Aktion 100.000",
-   "start": "2026-12-18T14:00",
-   "end": null,
-   "venue": "Friedrichsau, Festplatz am Messegelände",
-   "street": "Gänswieseweg",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "Erwachsene 11 € · Kinder 9 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53552/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=167382955&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40352,
-   "lon": 10.01182,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "by370w"
-  },
-  {
-   "title": "Open 3D-Drucker Lab",
-   "subtitle": "Offenes 3D Drucken für alle",
-   "start": "2026-12-18T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45819/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1646701064&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "wlieh2"
-  },
-  {
-   "title": "Fashion Lab",
-   "subtitle": "Nähen - Upcyceln - Reparieren",
-   "start": "2026-12-18T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45715/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1723412921&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "j590kk"
-  },
-  {
-   "title": "Open Game Lab",
-   "subtitle": "Virtual Reality - Indie und Retro Gaming",
-   "start": "2026-12-18T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45881/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-440314007&width=600&height=-1",
-   "categories": [
-    "Bildung",
-    "Kurse"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "bildung"
-   ],
-   "source": "ulm",
-   "id": "-7c7x58"
-  },
-  {
-   "title": "Open Fab Lab",
-   "subtitle": "Repair, Lasercutten und Löten",
-   "start": "2026-12-18T18:00",
-   "end": null,
-   "venue": "Verschwörhaus",
-   "street": "Weinhof 9",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50385/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-2079890066&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39646,
-   "lon": 9.99042,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-8fgmj3"
-  },
-  {
-   "title": "ULMFASSBAR",
-   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
-   "start": "2026-12-18T20:00",
-   "end": null,
-   "venue": "Florian Zimmer Theater",
-   "street": "Grethe-Weiser-Straße 2/1",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-   "image": "",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38393,
-   "lon": 10.00759,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "fjugv"
-  },
   {
    "title": "Ulmer Wochenmarkt | Münsterplatz",
    "subtitle": "Weil frisch einfach besser ist!",
@@ -261,6 +72,29 @@
    ],
    "source": "ulm",
    "id": "bp0aw0"
+  },
+  {
+   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+   "subtitle": "",
+   "start": "2026-12-19T09:00",
+   "end": null,
+   "venue": "Münsterplatz",
+   "street": "",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
+   "image": "",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40397,
+   "lon": 10.00001,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-qycmm8"
   },
   {
    "title": "Stadtführung mit Besichtigung des Münsters",
@@ -598,6 +432,30 @@
    "id": "-9dba4c"
   },
   {
+   "title": "Mittelalterlicher Weihnachtsmarkt in Neu-Ulm 2026",
+   "subtitle": "",
+   "start": "2026-12-19T11:30",
+   "end": null,
+   "venue": "Rathausplatz Neu-Ulm",
+   "street": "Augsburger Straße 15",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50754/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=132453292&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Märkte & Messen"
+   ],
+   "lat": 48.39542,
+   "lon": 10.00121,
+   "types": [
+    "maerkte"
+   ],
+   "source": "ulm",
+   "id": "-4xfgaw"
+  },
+  {
    "title": "P12 im Advent",
    "subtitle": "Wort und Musik zur Mittagszeit",
    "start": "2026-12-19T12:00",
@@ -762,6 +620,30 @@
    ],
    "source": "ulm",
    "id": "-yap17g"
+  },
+  {
+   "title": "ULMFASSBAR",
+   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
+   "start": "2026-12-19T15:00",
+   "end": null,
+   "venue": "Florian Zimmer Theater",
+   "street": "Grethe-Weiser-Straße 2/1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
+   "image": "",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38393,
+   "lon": 10.00759,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "dbfuo4"
   },
   {
    "title": "Märchenjurte Mittelalterlicher Weihnachtsmarkt Neu-Ulm",
