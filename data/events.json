@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T23:00:05.593Z",
- "count": 111,
+ "generated": "2026-12-22T11:31:28.847Z",
+ "count": 112,
  "events": [
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
@@ -70,30 +70,6 @@
    ],
    "source": "ulm",
    "id": "nvb0bs"
-  },
-  {
-   "title": "Fasziengymnastik - für jedes Alter",
-   "subtitle": "Faszien stärken ohne Faszienrolle",
-   "start": "2026-12-22T09:30",
-   "end": null,
-   "venue": "Johanneshaus",
-   "street": "Johannesplatz 4",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "Teilnahmebeitrag pro Treffen 3 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51459/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1114988062&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Sport"
-   ],
-   "lat": 48.39453,
-   "lon": 10.00008,
-   "types": [
-    "sport"
-   ],
-   "source": "ulm",
-   "id": "1vtlik"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -380,6 +356,29 @@
    ],
    "source": "ulm",
    "id": "-oisykt"
+  },
+  {
+   "title": "La Fleur Winterzauber Blaustein",
+   "subtitle": "Wintertreff am Marktplatz",
+   "start": "2026-12-22T16:00",
+   "end": null,
+   "venue": "Marktplatz Blaustein",
+   "street": "Marktplatz 8",
+   "zip": "89134",
+   "city": "Blaustein",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54489/",
+   "image": "",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.41559,
+   "lon": 9.91969,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-e53am8"
   },
   {
    "title": "Bauch Intensiv",
@@ -1494,6 +1493,30 @@
    ],
    "source": "ulm",
    "id": "-libc7y"
+  },
+  {
+   "title": "CHRISTMAS inna DANCEHALL MIT SOUND AMBASSADORS 6 MONTARO",
+   "subtitle": "REGGAE - DANCEHALL - HIP-HOP",
+   "start": "2026-12-25T22:00",
+   "end": null,
+   "venue": "Hemperium",
+   "street": "Zinglerstraße 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54485/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-332912757&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39649,
+   "lon": 9.98529,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "8a6qt6"
   },
   {
    "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
