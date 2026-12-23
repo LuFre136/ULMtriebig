@@ -1,30 +1,7 @@
 {
- "generated": "2026-12-22T21:26:36.336Z",
- "count": 108,
+ "generated": "2026-12-23T11:26:39.982Z",
+ "count": 107,
  "events": [
-  {
-   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-   "subtitle": "",
-   "start": "2026-12-22T09:00",
-   "end": null,
-   "venue": "Münsterplatz",
-   "street": "",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "nvb0bs"
-  },
   {
    "title": "Ulmer Wochenmarkt | Münsterplatz",
    "subtitle": "Weil frisch einfach besser ist!",
@@ -97,27 +74,27 @@
    "id": "fk9ef6"
   },
   {
-   "title": "Winterfreude pur beim Eisstockschießen",
-   "subtitle": "Winterfreude pur – Eisstockschießen & Genuss in der Seeberger Genusswelt!",
-   "start": "2026-12-23T08:00",
+   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+   "subtitle": "",
+   "start": "2026-12-23T09:00",
    "end": null,
-   "venue": "Seeberger Genusswelt GmbH",
-   "street": "Hans-Lorenser-Str. 20",
-   "zip": "89079",
+   "venue": "Münsterplatz",
+   "street": "",
+   "zip": "89073",
    "city": "Ulm",
-   "price": "1 Stunde 79 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53840/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1316410959&width=600&height=-1",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
+   "image": "",
    "categories": [
     "Freizeit"
    ],
-   "lat": 48.35945,
-   "lon": 9.95132,
+   "lat": 48.40397,
+   "lon": 10.00001,
    "types": [
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "w8un21"
+   "id": "h3whjb"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
