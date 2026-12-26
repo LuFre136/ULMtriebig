@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T21:18:14.813Z",
+ "generated": "2026-12-26T10:57:08.744Z",
  "count": 110,
  "events": [
   {
    "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
    "subtitle": "",
-   "start": "2026-12-25T09:00",
+   "start": "2026-12-26T09:00",
    "end": null,
    "venue": "Münsterplatz",
    "street": "",
@@ -23,54 +23,7 @@
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "3l3fyd"
-  },
-  {
-   "title": "Das Ukulele-Mitspiel-Konzert für einen guten Zweck",
-   "subtitle": "Vier Akkorde für ein Halleluja",
-   "start": "2026-12-25T20:00",
-   "end": null,
-   "venue": "Fiddler’s Green Irish Pub",
-   "street": "Volkertshofener Straße 7A",
-   "zip": "89284",
-   "city": "Pfaffenhofen",
-   "price": "kostenlos",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53809/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1021069754&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.35089,
-   "lon": 10.15547,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "imnbd7"
-  },
-  {
-   "title": "ULMFASSBAR",
-   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
-   "start": "2026-12-25T20:00",
-   "end": null,
-   "venue": "Florian Zimmer Theater",
-   "street": "Grethe-Weiser-Straße 2/1",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-   "image": "",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38393,
-   "lon": 10.00759,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "5o72oz"
+   "id": "-36b2u4"
   },
   {
    "title": "Louise Stomps. Konturen des Inneren",
@@ -312,30 +265,6 @@
    "id": "ssq12u"
   },
   {
-   "title": "Max und Moritz",
-   "subtitle": "Familienstück zur Weihnachtszeit",
-   "start": "2026-12-26T11:00",
-   "end": null,
-   "venue": "Theater Ulm, GROSSES HAUS",
-   "street": "Herbert-von-Karajan-Platz 1",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53856/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-832956158&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.4015,
-   "lon": 9.98642,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "-4vzovm"
-  },
-  {
    "title": "Die Einsteins - Museum einer Ulmer Familie",
    "subtitle": "",
    "start": "2026-12-26T11:00",
@@ -456,6 +385,30 @@
    "id": "-s4ly67"
   },
   {
+   "title": "Max und Moritz",
+   "subtitle": "Familienstück zur Weihnachtszeit",
+   "start": "2026-12-26T13:00",
+   "end": null,
+   "venue": "Theater Ulm, GROSSES HAUS",
+   "street": "Herbert-von-Karajan-Platz 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53856/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-832956158&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.4015,
+   "lon": 9.98642,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-4iilpw"
+  },
+  {
    "title": "Action Painting",
    "subtitle": "",
    "start": "2026-12-26T13:00",
@@ -524,6 +477,30 @@
    ],
    "source": "ulm",
    "id": "-j05g8r"
+  },
+  {
+   "title": "ULMFASSBAR",
+   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
+   "start": "2026-12-26T15:00",
+   "end": null,
+   "venue": "Florian Zimmer Theater",
+   "street": "Grethe-Weiser-Straße 2/1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
+   "image": "",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38393,
+   "lon": 10.00759,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "ik32w8"
   },
   {
    "title": "Foto Walk: spazieren und fotografieren – jeden Samstag",
@@ -2604,6 +2581,30 @@
    ],
    "source": "ulm",
    "id": "-xn6lg1"
+  },
+  {
+   "title": "Kinder-Hochschule: Wenn Maschinen mitreden",
+   "subtitle": "",
+   "start": "2027-01-09T10:30",
+   "end": null,
+   "venue": "vh Ulm, Club Orange",
+   "street": "Kornhausplatz 5",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53650/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-596538230&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Vorträge"
+   ],
+   "lat": 48.40006,
+   "lon": 9.99453,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "9q632o"
   }
  ]
 }
