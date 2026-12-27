@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T20:07:05.469Z",
- "count": 108,
+ "generated": "2026-12-27T11:08:05.433Z",
+ "count": 109,
  "events": [
   {
    "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
    "subtitle": "",
-   "start": "2026-12-26T09:00",
+   "start": "2026-12-27T09:00",
    "end": null,
    "venue": "Münsterplatz",
    "street": "",
@@ -23,128 +23,7 @@
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "-36b2u4"
-  },
-  {
-   "title": "Weiber 2.0 - Schiff ahoi",
-   "subtitle": "Leinen los für Spaß bei Kreuzfahrt",
-   "start": "2026-12-26T19:00",
-   "end": null,
-   "venue": "Theater Neu-Ulm",
-   "street": "Hermann-Köhl-Straße 3",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53497/",
-   "image": "",
-   "categories": [
-    "Kultur",
-    "Bühne"
-   ],
-   "lat": 48.39431,
-   "lon": 9.99757,
-   "types": [
-    "buehne"
-   ],
-   "source": "ulm",
-   "id": "oqzt9l"
-  },
-  {
-   "title": "Eisdisco - Der coolste Samstagabend!",
-   "subtitle": "Eissportanlage am Donaubad",
-   "start": "2026-12-26T19:00",
-   "end": null,
-   "venue": "Eissportanlage des Donaubad",
-   "street": "Wiblingerstr. 55",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "Familie groß 17,50 € · Familie klein 11 € …",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53756/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-327559323&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.38585,
-   "lon": 9.98554,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "-2rlxqc"
-  },
-  {
-   "title": "ULMFASSBAR",
-   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
-   "start": "2026-12-26T20:00",
-   "end": null,
-   "venue": "Florian Zimmer Theater",
-   "street": "Grethe-Weiser-Straße 2/1",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-   "image": "",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38393,
-   "lon": 10.00759,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "5uxm9u"
-  },
-  {
-   "title": "#love90’s – winter edition",
-   "subtitle": "",
-   "start": "2026-12-26T21:00",
-   "end": null,
-   "venue": "Cocomo Club Ulm",
-   "street": "Hirschstraße 12",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53466/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=893810953&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.39889,
-   "lon": 9.98925,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "p9s4nb"
-  },
-  {
-   "title": "Eltern mit Baby Spaziergang – jeden Sonntag",
-   "subtitle": "peerwalk",
-   "start": "2026-12-27T09:30",
-   "end": null,
-   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
-   "street": "Vestgasse",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47802/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1015178652&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39704,
-   "lon": 9.99289,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "j0sa65"
+   "id": "-9xplml"
   },
   {
    "title": "Louise Stomps. Konturen des Inneren",
@@ -169,30 +48,6 @@
    ],
    "source": "ulm",
    "id": "f0um91"
-  },
-  {
-   "title": "Gottesdienst",
-   "subtitle": "Begegne Gott neu - lebendig & persönlich",
-   "start": "2026-12-27T10:00",
-   "end": null,
-   "venue": "Connect Church Ulm",
-   "street": "Riedweg 37d",
-   "zip": "89081",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47593/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=22472329&width=600&height=-1",
-   "categories": [
-    "Stadt",
-    "Religion"
-   ],
-   "lat": 48.40136,
-   "lon": 9.94318,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-xif24o"
   },
   {
    "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
@@ -622,6 +477,30 @@
    "id": "8upy9l"
   },
   {
+   "title": "ULMFASSBAR",
+   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
+   "start": "2026-12-27T15:00",
+   "end": null,
+   "venue": "Florian Zimmer Theater",
+   "street": "Grethe-Weiser-Straße 2/1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
+   "image": "",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38393,
+   "lon": 10.00759,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "iqtmh3"
+  },
+  {
    "title": "Così fan tutte",
    "subtitle": "Oper in zwei Akten, Musik von Wolfgang Amadeus Mozart, Libretto von Lorenzo Da Ponte, In italienischer Sprache mit deutschen Übertiteln",
    "start": "2026-12-27T15:00",
@@ -644,6 +523,30 @@
    ],
    "source": "ulm",
    "id": "7svyrj"
+  },
+  {
+   "title": "Weiber 2.0 - Schiff ahoi",
+   "subtitle": "Leinen los für Spaß bei Kreuzfahrt",
+   "start": "2026-12-27T16:00",
+   "end": null,
+   "venue": "Theater Neu-Ulm",
+   "street": "Hermann-Köhl-Straße 3",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53497/",
+   "image": "",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.39431,
+   "lon": 9.99757,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-5et1wz"
   },
   {
    "title": "Ideen und Projekte Walk – jeden Sonntag",
@@ -2418,6 +2321,31 @@
    "id": "-3vedp5"
   },
   {
+   "title": "Eisdisco - Der coolste Samstagabend!",
+   "subtitle": "Eissportanlage am Donaubad",
+   "start": "2027-01-09T19:00",
+   "end": null,
+   "venue": "Eissportanlage des Donaubad",
+   "street": "Wiblingerstr. 55",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "Familie groß 17,50 € · Familie klein 11 € …",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53756/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-327559323&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Party",
+    "Club & Disco"
+   ],
+   "lat": 48.38585,
+   "lon": 9.98554,
+   "types": [
+    "partys"
+   ],
+   "source": "ulm",
+   "id": "-pf8h26"
+  },
+  {
    "title": "DER NUSSKNACKER",
    "subtitle": "Classisco Ballet Napoli",
    "start": "2027-01-09T19:00",
@@ -2559,6 +2487,102 @@
    ],
    "source": "ulm",
    "id": "n5sfj0"
+  },
+  {
+   "title": "Deutschunterricht Hip Hop & Reggae mit deutschen Texten",
+   "subtitle": "Lehrkräfte: DJ T-Rex & Cock-A-Hoop Unterrichtsstoff: Hip Hop & Reggae mit deutschen Texten Klassenzimmer: Hemperium",
+   "start": "2027-01-09T21:00",
+   "end": null,
+   "venue": "Hemperium",
+   "street": "Zinglerstraße 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54486/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-201440536&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39649,
+   "lon": 9.98529,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "-si26ih"
+  },
+  {
+   "title": "Jazz in Time - Konzertfrühstück 2027",
+   "subtitle": "Ein Konzert zugunsten der Aktion 100.000",
+   "start": "2027-01-10T10:00",
+   "end": null,
+   "venue": "café stadthaus",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Normalpreis 15 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53558/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-50450861&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "-5a49g8"
+  },
+  {
+   "title": "Vision Board & Brunch Workshop Ulm",
+   "subtitle": "Deine Vision zum Anfassen",
+   "start": "2027-01-10T11:00",
+   "end": null,
+   "venue": "werk.stadt.ulm",
+   "street": "Rosengasse 11",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Einzelticket 89 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51114/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=96136469&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Kurse"
+   ],
+   "lat": 48.40114,
+   "lon": 9.99491,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "-p90oee"
+  },
+  {
+   "title": "Öffentliche Führungen: Vom Logo zur Identität",
+   "subtitle": "",
+   "start": "2027-01-10T11:15",
+   "end": null,
+   "venue": "HfG-Archiv Ulm",
+   "street": "Am Hochsträß 8",
+   "zip": "89081",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53599/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-104708722&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.3814,
+   "lon": 9.94848,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "-3amrrr"
   }
  ]
 }
