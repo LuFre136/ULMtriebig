@@ -1,77 +1,7 @@
 {
- "generated": "2026-12-27T20:39:00.876Z",
- "count": 101,
+ "generated": "2026-12-28T13:01:20.700Z",
+ "count": 100,
  "events": [
-  {
-   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
-   "subtitle": "",
-   "start": "2026-12-27T09:00",
-   "end": null,
-   "venue": "Münsterplatz",
-   "street": "",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
-   "image": "",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40397,
-   "lon": 10.00001,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-9xplml"
-  },
-  {
-   "title": "Maximilian Jäger & Band",
-   "subtitle": "Live im Pub",
-   "start": "2026-12-27T19:30",
-   "end": null,
-   "venue": "Fiddler’s Green Irish Pub",
-   "street": "Volkertshofener Straße 7A",
-   "zip": "89284",
-   "city": "Pfaffenhofen",
-   "price": "Erwachsene 15 €",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53810/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-436205628&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.35089,
-   "lon": 10.15547,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "3yirbd"
-  },
-  {
-   "title": "ULMFASSBAR",
-   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
-   "start": "2026-12-27T20:00",
-   "end": null,
-   "venue": "Florian Zimmer Theater",
-   "street": "Grethe-Weiser-Straße 2/1",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
-   "image": "",
-   "categories": [
-    "Freizeit",
-    "Feste & Events"
-   ],
-   "lat": 48.38393,
-   "lon": 10.00759,
-   "types": [
-    "feste"
-   ],
-   "source": "ulm",
-   "id": "61o5up"
-  },
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
    "subtitle": "Radio selber machen statt einfach nur hören",
@@ -94,6 +24,29 @@
    ],
    "source": "ulm",
    "id": "-i8r7j7"
+  },
+  {
+   "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
+   "subtitle": "",
+   "start": "2026-12-28T09:00",
+   "end": null,
+   "venue": "Münsterplatz",
+   "street": "",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54219/",
+   "image": "",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40397,
+   "lon": 10.00001,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-gp44f2"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
@@ -497,6 +450,30 @@
    ],
    "source": "ulm",
    "id": "w0cr2c"
+  },
+  {
+   "title": "ULMFASSBAR",
+   "subtitle": "by Florian Zimmer Die große Show der Illusionen",
+   "start": "2026-12-29T15:00",
+   "end": null,
+   "venue": "Florian Zimmer Theater",
+   "street": "Grethe-Weiser-Straße 2/1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52889/",
+   "image": "",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38393,
+   "lon": 10.00759,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "j4apmt"
   },
   {
    "title": "La Fleur Winterzauber Blaustein",
