@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T13:01:20.700Z",
+ "generated": "2026-12-29T00:37:08.682Z",
  "count": 100,
  "events": [
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
    "subtitle": "Radio selber machen statt einfach nur hören",
-   "start": "2026-12-28T07:00",
+   "start": "2026-12-29T07:00",
    "end": null,
    "venue": "Radio freeFM",
    "street": "Platzgasse 18",
@@ -23,12 +23,12 @@
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "-i8r7j7"
+   "id": "-p05qbo"
   },
   {
    "title": "Ulm im Winterzauber – Deine Weihnachtsschatzsuche",
    "subtitle": "",
-   "start": "2026-12-28T09:00",
+   "start": "2026-12-29T09:00",
    "end": null,
    "venue": "Münsterplatz",
    "street": "",
@@ -46,12 +46,12 @@
     "sonstiges"
    ],
    "source": "ulm",
-   "id": "-gp44f2"
+   "id": "-ngin7j"
   },
   {
    "title": "Zwischen Berlin und Tbilissi. Junge Fotograf*innen schauen auf ihre Welt",
    "subtitle": "",
-   "start": "2026-12-28T10:00",
+   "start": "2026-12-29T10:00",
    "end": null,
    "venue": "Stadthaus Ulm",
    "street": "Münsterplatz 50",
@@ -70,219 +70,7 @@
     "ausstellungen"
    ],
    "source": "ulm",
-   "id": "7vsk31"
-  },
-  {
-   "title": "Santa Claus is taking a nap",
-   "subtitle": "Fotos von Nadja Wollinsky",
-   "start": "2026-12-28T10:00",
-   "end": null,
-   "venue": "Stadthaus Ulm",
-   "street": "Münsterplatz 50",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53782/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1723902614&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Ausstellungen"
-   ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "ausstellungen"
-   ],
-   "source": "ulm",
-   "id": "vdfwgt"
-  },
-  {
-   "title": "Quartierstreff Mitte/Ost",
-   "subtitle": "Gemeinsam weniger allein",
-   "start": "2026-12-28T13:30",
-   "end": null,
-   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
-   "street": "Schaffnerstraße 17",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40354,
-   "lon": 9.99427,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "p9p4d"
-  },
-  {
-   "title": "Stadtführung mit Besichtigung des Münsters",
-   "subtitle": "Klassische Führung",
-   "start": "2026-12-28T14:30",
-   "end": null,
-   "venue": "Tourist-Information, Stadthaus",
-   "street": "Münsterplatz 50",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "Erwachsene/adults 12 € · Ermäßigt/Reduced 2025/26 8 € …",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-844211622&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Führungen & Exkursionen"
-   ],
-   "lat": 48.39801,
-   "lon": 9.9907,
-   "types": [
-    "fuehrungen"
-   ],
-   "source": "ulm",
-   "id": "-o6cmco"
-  },
-  {
-   "title": "Lust auf einen Spaziergang?",
-   "subtitle": "Gemeinsam unterwegs in Ulm",
-   "start": "2026-12-28T14:30",
-   "end": null,
-   "venue": "Gegenüber Straßenbahnhaltestelle Staufenring",
-   "street": "Staufenring",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48574/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=227769541&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.40605,
-   "lon": 10.00078,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-smf9my"
-  },
-  {
-   "title": "Conni - Das Musical",
-   "subtitle": "Die Mitmach-Musicalproduction von Cocomico!",
-   "start": "2026-12-28T15:00",
-   "end": null,
-   "venue": "Edwin-Scharff-Haus",
-   "street": "Silcherstraße 40",
-   "zip": "89231",
-   "city": "Neu-Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/52994/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2033144328&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39345,
-   "lon": 9.9911,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "rjbx8l"
-  },
-  {
-   "title": "KI Walk – jeden Montag",
-   "subtitle": "peerwalk",
-   "start": "2026-12-28T18:00",
-   "end": null,
-   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
-   "street": "Vestgasse",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47145/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-525081788&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39704,
-   "lon": 9.99289,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-oxdln9"
-  },
-  {
-   "title": "Französisch Spaziergang - jeden Montag",
-   "subtitle": "peerwalk",
-   "start": "2026-12-28T18:30",
-   "end": null,
-   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
-   "street": "Vestgasse",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47143/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-785434234&width=600&height=-1",
-   "categories": [
-    "Freizeit"
-   ],
-   "lat": 48.39704,
-   "lon": 9.99289,
-   "types": [
-    "sonstiges"
-   ],
-   "source": "ulm",
-   "id": "-w6nsmh"
-  },
-  {
-   "title": "BRAITINGER - Palastrock aus Ulm",
-   "subtitle": "Benefizkonzert zugunsten der Aktion 100.000",
-   "start": "2026-12-28T20:00",
-   "end": null,
-   "venue": "Altes Theater Ulm",
-   "street": "Wagnerstraße 1",
-   "zip": "89077",
-   "city": "Ulm",
-   "price": "Support-Ticket 25 € · Standard-Ticket 15 € …",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53553/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=776949932&width=600&height=-1",
-   "categories": [
-    "Kultur",
-    "Musik"
-   ],
-   "lat": 48.39336,
-   "lon": 9.98005,
-   "types": [
-    "konzerte"
-   ],
-   "source": "ulm",
-   "id": "-4ee33b"
-  },
-  {
-   "title": "FUCKIN' MONDAY: Getränkebörse!",
-   "subtitle": "We fuckin' make you love Monday!",
-   "start": "2026-12-28T21:00",
-   "end": null,
-   "venue": "Hinteres Kreuz",
-   "street": "Schelergasse 2",
-   "zip": "89073",
-   "city": "Ulm",
-   "price": "",
-   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50410/",
-   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1175140435&width=600&height=-1",
-   "categories": [
-    "Freizeit",
-    "Party",
-    "Club & Disco"
-   ],
-   "lat": 48.3967,
-   "lon": 9.99471,
-   "types": [
-    "partys"
-   ],
-   "source": "ulm",
-   "id": "-rm1480"
+   "id": "bdmjhq"
   },
   {
    "title": "GRÜN kann ab und zu auch sehr skurril sein",
@@ -307,6 +95,30 @@
    ],
    "source": "ulm",
    "id": "-k3l7i0"
+  },
+  {
+   "title": "Santa Claus is taking a nap",
+   "subtitle": "Fotos von Nadja Wollinsky",
+   "start": "2026-12-29T10:00",
+   "end": null,
+   "venue": "Stadthaus Ulm",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53782/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1723902614&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "yv9vvi"
   },
   {
    "title": "Dauerausstellung \"Hochschule für Gestaltung Ulm: Von der Stunde Null bis 1968\"",
@@ -450,6 +262,30 @@
    ],
    "source": "ulm",
    "id": "w0cr2c"
+  },
+  {
+   "title": "Stadtführung mit Besichtigung des Münsters",
+   "subtitle": "Klassische Führung",
+   "start": "2026-12-29T14:30",
+   "end": null,
+   "venue": "Tourist-Information, Stadthaus",
+   "street": "Münsterplatz 50",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Erwachsene/adults 12 € · Ermäßigt/Reduced 2025/26 8 € …",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/38736/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-844211622&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Führungen & Exkursionen"
+   ],
+   "lat": 48.39801,
+   "lon": 9.9907,
+   "types": [
+    "fuehrungen"
+   ],
+   "source": "ulm",
+   "id": "2ts19z"
   },
   {
    "title": "ULMFASSBAR",
@@ -1090,6 +926,29 @@
    "id": "-yvaxqc"
   },
   {
+   "title": "Quartierstreff Mitte/Ost",
+   "subtitle": "Gemeinsam weniger allein",
+   "start": "2026-12-31T13:30",
+   "end": null,
+   "venue": "Bürgerhaus Mitte, Cafeteria (EG)",
+   "street": "Schaffnerstraße 17",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51276/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1662700948&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40354,
+   "lon": 9.99427,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "ckutlh"
+  },
+  {
    "title": "Silvester im Florian Zimmer Theater",
    "subtitle": "Zaubershow mit Umtrunk um Mitternacht und Party",
    "start": "2026-12-31T15:00",
@@ -1351,6 +1210,52 @@
    ],
    "source": "ulm",
    "id": "-81hmmt"
+  },
+  {
+   "title": "KI Walk – jeden Montag",
+   "subtitle": "peerwalk",
+   "start": "2027-01-04T18:00",
+   "end": null,
+   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
+   "street": "Vestgasse",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47145/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-525081788&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39704,
+   "lon": 9.99289,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-kw85py"
+  },
+  {
+   "title": "Französisch Spaziergang - jeden Montag",
+   "subtitle": "peerwalk",
+   "start": "2027-01-04T18:30",
+   "end": null,
+   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
+   "street": "Vestgasse",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/47143/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-785434234&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39704,
+   "lon": 9.99289,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-s5icp6"
   },
   {
    "title": "Schneideplotter-Einweisung",
@@ -2372,6 +2277,101 @@
    ],
    "source": "ulm",
    "id": "7hr466"
+  },
+  {
+   "title": "Kleine Buchentdecker*innen in der Zentralbibliothek",
+   "subtitle": "",
+   "start": "2027-01-11T15:00",
+   "end": null,
+   "venue": "Kinderbibliothek Ulm",
+   "street": "Vestgasse 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54278/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1030841263&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39672,
+   "lon": 9.99263,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-qap1kz"
+  },
+  {
+   "title": "Yoga mit Stuhl Prävention (10er Kurs)",
+   "subtitle": "Die Kosten werden von den Krankenkassen zu 80-100% erstattet",
+   "start": "2027-01-11T17:00",
+   "end": null,
+   "venue": "Stuntwerk",
+   "street": "Berliner Straße 25",
+   "zip": "89250",
+   "city": "Senden",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/49840/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1437602176&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Sport"
+   ],
+   "lat": 48.33371,
+   "lon": 10.03701,
+   "types": [
+    "sport"
+   ],
+   "source": "ulm",
+   "id": "-jmf4k3"
+  },
+  {
+   "title": "Yoga Mobility Präventionskurs (10er Kurs)",
+   "subtitle": "Die Kosten werden von den Krankenkassen zu 80-100 % erstattet",
+   "start": "2027-01-11T18:00",
+   "end": null,
+   "venue": "Stuntwerk",
+   "street": "Berliner Straße 25",
+   "zip": "89250",
+   "city": "Senden",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/48399/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1297516642&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Sport"
+   ],
+   "lat": 48.33371,
+   "lon": 10.03701,
+   "types": [
+    "sport"
+   ],
+   "source": "ulm",
+   "id": "-az456z"
+  },
+  {
+   "title": "ROXY singt!",
+   "subtitle": "Aus voller Kehle für die Seele",
+   "start": "2027-01-11T20:00",
+   "end": null,
+   "venue": "ROXY Ulm, Werkhalle",
+   "street": "Schillerstraße 1/12",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "VVK 15 € · AK 17 € …",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50830/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=510757267&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.39131,
+   "lon": 9.98535,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "t99riu"
   }
  ]
 }
