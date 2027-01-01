@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:45:38.047Z",
- "count": 86,
+ "generated": "2027-01-01T22:14:29.878Z",
+ "count": 101,
  "events": [
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
@@ -305,6 +305,54 @@
    ],
    "source": "ulm",
    "id": "-2fe4b1"
+  },
+  {
+   "title": "Neujahrskonzert 2027",
+   "subtitle": "",
+   "start": "2027-01-06T11:00",
+   "end": null,
+   "venue": "Theater Ulm, GROSSES HAUS",
+   "street": "Herbert-von-Karajan-Platz 1",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53857/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-706173853&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Musik"
+   ],
+   "lat": 48.4015,
+   "lon": 9.98642,
+   "types": [
+    "konzerte"
+   ],
+   "source": "ulm",
+   "id": "mxairl"
+  },
+  {
+   "title": "Die Einsteins - Museum einer Ulmer Familie",
+   "subtitle": "",
+   "start": "2027-01-06T11:00",
+   "end": null,
+   "venue": "Museum „Die Einsteins“",
+   "street": "Weinhof 19",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53881/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1934323882&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.39598,
+   "lon": 9.99137,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "2itsj"
   },
   {
    "title": "\"Wunschzettel 5.0\" XMAS-Show",
@@ -800,6 +848,29 @@
    ],
    "source": "ulm",
    "id": "eu0xvw"
+  },
+  {
+   "title": "Spazieren und Leute treffen - jeden Freitag 17 Uhr",
+   "subtitle": "peerwalk",
+   "start": "2027-01-08T17:00",
+   "end": null,
+   "venue": "Treffpunkt: vor der Stadtbibliothek Ulm",
+   "street": "Vestgasse",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/45203/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=905520045&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.39704,
+   "lon": 9.99289,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "wgt2te"
   },
   {
    "title": "Männer WG",
@@ -2029,6 +2100,292 @@
    ],
    "source": "ulm",
    "id": "jh8o4i"
+  },
+  {
+   "title": "Hans (Nick) Roericht, Erscheinungsbild Heinle, Wischer und Partner",
+   "subtitle": "",
+   "start": "2027-01-15T15:00",
+   "end": null,
+   "venue": "HfG-Archiv Ulm",
+   "street": "Am Hochsträß 8",
+   "zip": "89081",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53601/",
+   "image": "",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.3814,
+   "lon": 9.94848,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "41kvi8"
+  },
+  {
+   "title": "Begegnungscafe",
+   "subtitle": "",
+   "start": "2027-01-15T15:30",
+   "end": null,
+   "venue": "Friedenskirche Neu-Ulm",
+   "street": "John-F.-Kennedy-Str. 6",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/46615/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1664491489&width=600&height=-1",
+   "categories": [
+    "Stadt",
+    "Stadt & Gemeinde"
+   ],
+   "lat": 48.37963,
+   "lon": 10.00735,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "qwfpir"
+  },
+  {
+   "title": "karst",
+   "subtitle": "",
+   "start": "2027-01-15T16:00",
+   "end": null,
+   "venue": "PUTTE - Projektraum für aktuelle Kunst in Neu-Ulm",
+   "street": "Brückenstraße 2",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54334/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-377674269&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.39823,
+   "lon": 10.00425,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "-qnym98"
+  },
+  {
+   "title": "Osteoporose Selbsthilfe Treff",
+   "subtitle": "",
+   "start": "2027-01-15T16:30",
+   "end": null,
+   "venue": "Naturheilverein Ulm/Neu-Ulm e.V.",
+   "street": "Söflinger Straße 210",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "kostenlos",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/40318/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-990298107&width=600&height=-1",
+   "categories": [
+    "Bildung"
+   ],
+   "lat": 48.39453,
+   "lon": 9.96238,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "-gnf183"
+  },
+  {
+   "title": "Pfadfindertreff \"Royal Rangers\"",
+   "subtitle": "",
+   "start": "2027-01-15T17:00",
+   "end": null,
+   "venue": "Connect Church Ulm",
+   "street": "Riedweg 37d",
+   "zip": "89081",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/50844/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=733885478&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Vereine"
+   ],
+   "lat": 48.40136,
+   "lon": 9.94318,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "m633pj"
+  },
+  {
+   "title": "Was von uns bleibt",
+   "subtitle": "Ein Theaterstück über Familie und Wahnsinn frei nach Shakespeares König Lear",
+   "start": "2027-01-15T17:30",
+   "end": null,
+   "venue": "HEINERS, Anna-Pfänder-Saal",
+   "street": "Heiner-Metzger-Platz 1",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54482/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-1874688415&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.39402,
+   "lon": 10.00348,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-rq4abo"
+  },
+  {
+   "title": "Wine Glass Painting & Wine Workshop Ulm",
+   "subtitle": "Creativity tastes better with wine",
+   "start": "2027-01-15T18:30",
+   "end": null,
+   "venue": "werk.stadt.ulm",
+   "street": "Rosengasse 11",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "Einzelticket 55 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51201/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-252065902&width=600&height=-1",
+   "categories": [
+    "Freizeit"
+   ],
+   "lat": 48.40114,
+   "lon": 9.99491,
+   "types": [
+    "sonstiges"
+   ],
+   "source": "ulm",
+   "id": "-b56kf9"
+  },
+  {
+   "title": "Lange Saunaabende mit Motto",
+   "subtitle": "",
+   "start": "2027-01-15T19:00",
+   "end": null,
+   "venue": "Donaubad Neu-Ulm",
+   "street": "Wiblingerstr. 55",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/37710/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-382070367&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.38585,
+   "lon": 9.98554,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "-v0yq3f"
+  },
+  {
+   "title": "Der kleine Bauchkasten",
+   "subtitle": "Bauchredner-Abend im Nix",
+   "start": "2027-01-15T19:30",
+   "end": null,
+   "venue": "Zum fröhlichen Nix - Kleinkunst-Cafe",
+   "street": "Hirschgasse 1",
+   "zip": "89143",
+   "city": "Blaubeuren",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54232/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1758048531&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.41276,
+   "lon": 9.78462,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "xpnzc1"
+  },
+  {
+   "title": "Ein Geschenk der Götter",
+   "subtitle": "von Oliver Haffner",
+   "start": "2027-01-15T20:00",
+   "end": null,
+   "venue": "theaterWerkstatt Ulm e.V.",
+   "street": "Schillerstraße 1",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "Ermäßigt 10 € · Normal 13 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53048/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-534243767&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Bühne"
+   ],
+   "lat": 48.39727,
+   "lon": 9.981,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-c3rdhr"
+  },
+  {
+   "title": "COSTA RICA",
+   "subtitle": "Natur pur",
+   "start": "2027-01-15T20:00",
+   "end": null,
+   "venue": "Edwin-Scharff-Haus, Kleiner Saal",
+   "street": "Silcherstraße 40",
+   "zip": "89231",
+   "city": "Neu-Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/53947/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-918036351&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Film"
+   ],
+   "lat": 48.39345,
+   "lon": 9.9911,
+   "types": [
+    "buehne"
+   ],
+   "source": "ulm",
+   "id": "-31fwm6"
+  },
+  {
+   "title": "Neon & Paint",
+   "subtitle": "",
+   "start": "2027-01-15T20:00",
+   "end": null,
+   "venue": "KreativEvents Studio.",
+   "street": "Fischergasse 38",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54115/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1620204194&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Feste & Events"
+   ],
+   "lat": 48.39516,
+   "lon": 9.99048,
+   "types": [
+    "feste"
+   ],
+   "source": "ulm",
+   "id": "-vzcsy2"
   }
  ]
 }
