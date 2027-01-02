@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T22:14:29.878Z",
- "count": 101,
+ "generated": "2027-01-02T11:26:21.471Z",
+ "count": 106,
  "events": [
   {
    "title": "Verlängert bis März 2027: Radio-Schnuppern bei free FM",
@@ -2386,6 +2386,126 @@
    ],
    "source": "ulm",
    "id": "-vzcsy2"
+  },
+  {
+   "title": "Elternkurs \"Kinder besser verstehen\"- Das Kleinkind (1-5 Jahre)",
+   "subtitle": "",
+   "start": "2027-01-16T09:30",
+   "end": null,
+   "venue": "Haus der Begegnung",
+   "street": "Grüner Hof 7",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54338/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=2029116362&width=600&height=-1",
+   "categories": [
+    "Bildung",
+    "Kurse"
+   ],
+   "lat": 48.39736,
+   "lon": 9.99715,
+   "types": [
+    "bildung"
+   ],
+   "source": "ulm",
+   "id": "-35y60g"
+  },
+  {
+   "title": "Ulms größte Baustelle verstehen!",
+   "subtitle": "",
+   "start": "2027-01-16T10:00",
+   "end": null,
+   "venue": "Aussichtsplattform ulm baut um",
+   "street": "Mörickestraße",
+   "zip": "89077",
+   "city": "Ulm",
+   "price": "7 €",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/51639/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=1041108181&width=600&height=-1",
+   "categories": [
+    "Freizeit",
+    "Führungen & Exkursionen"
+   ],
+   "lat": 48.39227,
+   "lon": 9.96906,
+   "types": [
+    "fuehrungen"
+   ],
+   "source": "ulm",
+   "id": "-u8vdm7"
+  },
+  {
+   "title": "Eröffnungswochenende bei freiem Eintritt für alle im Museum Ulm",
+   "subtitle": "Eröffnung der Ausstellung \"Dem Menschsein auf der Spur. Archäologie rund um Ulm\"",
+   "start": "2027-01-16T11:00",
+   "end": null,
+   "venue": "Museum Ulm",
+   "street": "Marktplatz 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54382/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=-212144689&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.3971,
+   "lon": 9.99473,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "1vfbsh"
+  },
+  {
+   "title": "Dem Menschsein auf der Spur. Archäologie rund um Ulm",
+   "subtitle": "Neue Ausstellung im Museum Ulm",
+   "start": "2027-01-16T11:00",
+   "end": null,
+   "venue": "Museum Ulm",
+   "street": "Marktplatz 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54397/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=139570219&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.3971,
+   "lon": 9.99473,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "j7s05c"
+  },
+  {
+   "title": "Ausstellung \"Dem Menschsein auf der Spur. Archäologie rund um Ulm",
+   "subtitle": "Löwenmensch entdecken im Museum Ulm",
+   "start": "2027-01-16T11:00",
+   "end": null,
+   "venue": "Museum Ulm",
+   "street": "Marktplatz 9",
+   "zip": "89073",
+   "city": "Ulm",
+   "price": "",
+   "url": "https://veranstaltungen.ulm.de/leoonline/portals/ulm/veranstaltungen/id/54443/",
+   "image": "https://leoevent.ulm.de/leoevent/FileBufferServlet?fileno=584669385&width=600&height=-1",
+   "categories": [
+    "Kultur",
+    "Ausstellungen"
+   ],
+   "lat": 48.3971,
+   "lon": 9.99473,
+   "types": [
+    "ausstellungen"
+   ],
+   "source": "ulm",
+   "id": "ms8d81"
   }
  ]
 }
